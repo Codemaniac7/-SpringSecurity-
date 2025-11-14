@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/movie-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/movie-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part-b-demo-project.iml" filepath="$PROJECT_DIR$/part-b-demo-project.iml" />
+    </modules>
+  </component>
+</project>
